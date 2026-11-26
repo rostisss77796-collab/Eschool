@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-School — освітній портал</title>
+<meta name="description" content="E-School — освітній портал для учнів, учителів і батьків">
+<style>
+:root{--blue:#1e5aa8;--navy:#173d70;--sky:#eaf3ff;--ink:#172b45;--muted:#65758b;--line:#e2e9f2;--bg:#f5f8fc;--white:#fff;--gold:#ffbd45;--green:#1d9365}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:11px;padding:11px 15px;font-weight:700}.wrap{max-width:1180px;margin:auto;padding:0 20px}.top{background:#143b70;color:#fff;font-size:13px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.headrow{display:flex;align-items:center;gap:20px;padding:16px 0}.brand{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:900;color:var(--navy);white-space:nowrap}.logo{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:linear-gradient(135deg,#2676d7,#164782);color:white;font-weight:900;font-size:25px}.search{flex:1;display:flex;max-width:560px}.search input{width:100%;border:1px solid #d6e1ef;background:#f7faff;border-radius:12px 0 0 12px;padding:12px 14px;outline:none}.search button{border-radius:0 12px 12px 0;background:var(--blue);color:white}.head-actions{display:flex;gap:8px;margin-left:auto}.btn-primary{background:var(--blue);color:#fff}.btn-light{background:#edf4ff;color:var(--blue)}.nav{border-top:1px solid #f0f3f8;display:flex;gap:5px;overflow:auto;padding:8px 0}.nav button{background:transparent;color:#40536b;white-space:nowrap;padding:9px 13px}.nav button.active,.nav button:hover{background:#eaf3ff;color:var(--blue)}.hero{margin:25px auto 22px;background:linear-gradient(110deg,#164a8b,#2776ce);border-radius:24px;color:#fff;overflow:hidden;position:relative}.hero-inner{padding:38px;max-width:720px;position:relative;z-index:1}.eyebrow{font-weight:800;letter-spacing:.08em;font-size:12px;color:#c8e2ff}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:13px 0}.hero p{font-size:17px;line-height:1.6;color:#e2efff;max-width:580px}.hero .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero .actions .white{background:white;color:#174c8c}.hero .actions .ghost{background:#ffffff20;color:white;border:1px solid #ffffff50}.hero-art{position:absolute;right:28px;bottom:-28px;font-size:150px;opacity:.16;transform:rotate(-8deg)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 30px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;gap:12px;align-items:center}.stat .ico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--sky);font-size:21px}.stat strong{display:block;font-size:20px}.stat span{font-size:12px;color:var(--muted)}.section{margin:30px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}.section-head h2{margin:0;font-size:25px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:14px}.link{color:var(--blue);font-weight:800;font-size:14px}.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.category{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px 12px;text-align:center;transition:.15s}.category:hover,.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px #1c47710d}.category .emoji{font-size:27px;display:block;margin-bottom:8px}.category b{font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.15s}.card-cover{height:115px;display:grid;place-items:center;font-size:44px;background:linear-gradient(135deg,#eaf3ff,#d7e9ff)}.card-cover.green{background:linear-gradient(135deg,#e3f7ee,#c5edda)}.card-cover.purple{background:linear-gradient(135deg,#f0eaff,#ddd0ff)}.card-body{padding:16px}.tag{display:inline-block;background:#edf4ff;color:#3569a8;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:800}.card h3{font-size:17px;margin:11px 0 7px}.card p{font-size:13px;color:var(--muted);line-height:1.5;margin:0 0 14px}.card-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #f0f3f7;padding-top:12px;font-size:12px;color:var(--muted)}.feature-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}.feature{border-radius:20px;padding:25px;background:#fff;border:1px solid var(--line)}.feature.blue{background:#eaf3ff;border-color:#d8e8fb}.feature h3{font-size:22px;margin:8px 0}.feature p{color:var(--muted);line-height:1.6}.feature .big{font-size:40px}.school-tools{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.tool{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;text-align:left}.tool span{font-size:23px;display:block;margin-bottom:9px}.tool b{font-size:14px}.tool small{display:block;color:var(--muted);margin-top:5px}.banner{background:#173d70;color:white;border-radius:20px;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.banner p{color:#d7e7fa;margin-bottom:0}.banner button{background:white;color:#174c8c;white-space:nowrap}.footer{margin-top:45px;background:#102f57;color:#dbe7f5;padding:35px 0}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footer h3{color:white}.footer p,.footer a{font-size:13px;color:#c0d1e6;line-height:1.8}.footer-links{display:grid;gap:7px}.modal-back{position:fixed;inset:0;background:#10233b80;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal-back.show{display:flex}.modal{background:white;border-radius:20px;padding:24px;max-width:430px;width:100%;box-shadow:0 20px 60px #0003}.modal h2{margin-top:0}.modal input,.modal select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;margin:7px 0 12px}.modal .close{float:right;background:#f0f4f9;color:#42566d}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#153b70;color:#fff;padding:13px 18px;border-radius:12px;box-shadow:0 8px 30px #0003;display:none;z-index:30}.toast.show{display:block}
+@media(max-width:850px){.headrow{flex-wrap:wrap}.search{order:3;flex-basis:100%;max-width:none}.head-actions{margin-left:auto}.stats{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(3,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.school-tools{grid-template-columns:repeat(2,1fr)}.hero-inner{padding:28px}.hero-art{font-size:100px;right:0}.feature-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{padding:0 13px}.brand{font-size:21px}.head-actions button{padding:9px}.hero-inner{padding:23px}.hero h1{font-size:31px}.hero p{font-size:15px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:17px}.categories{grid-template-columns:repeat(3,1fr);gap:8px}.category{padding:13px 7px}.cards{grid-template-columns:1fr}.card-cover{height:95px}.school-tools{grid-template-columns:repeat(2,1fr)}.section-head h2{font-size:21px}.banner{display:block}.banner button{margin-top:15px}.footer-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Освітній портал для учнів, учителів і батьків</span><span>Українська · E-School</span></div></div>
+<header class="header">
+ <div class="wrap">
+  <div class="headrow">
+   <a class="brand" href="#"><span class="logo">E</span><span>E-School</span></a>
+   <form class="search" id="searchForm"><input id="searchInput" placeholder="Знайти матеріали, тести, курси..." aria-label="Пошук"><button>Пошук</button></form>
+   <div class="head-actions"><button class="btn-light" onclick="openModal('register')">Реєстрація</button><button class="btn-primary" onclick="openModal('login')">Увійти</button></div>
+  </div>
+  <nav class="nav" id="nav">
+   <button class="active" data-section="Головна">Головна</button><button data-section="Матеріали">Матеріали</button><button data-section="Тести">Тести</button><button data-section="Курси">Курси</button><button data-section="Олімпіади">Олімпіади</button><button data-section="Вебінари">Вебінари</button><button data-section="Бібліотека">Бібліотека</button><button data-section="Моя школа">Моя школа</button>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero">
+  <div class="hero-inner"><div class="eyebrow">ТВОЯ ОСВІТА — ТВОЇ МОЖЛИВОСТІ</div><h1>Навчайся.<br>Створюй. Досягай.</h1><p>E-School — простір навчальних матеріалів, тестів, курсів та інструментів для сучасної школи.</p><div class="actions"><button class="white" onclick="scrollToId('popular')">Знайти матеріали</button><button class="ghost" onclick="showSection('Моя школа')">Моя школа →</button></div></div>
+  <div class="hero-art">✦</div>
+ </section>
+ <section class="stats">
+  <div class="stat"><div class="ico">📚</div><div><strong>Матеріали</strong><span>Для різних предметів</span></div></div>
+  <div class="stat"><div class="ico">📝</div><div><strong>Тести</strong><span>Перевір свої знання</span></div></div>
+  <div class="stat"><div class="ico">🎓</div><div><strong>Курси</strong><span>Навчайся онлайн</span></div></div>
+  <div class="stat"><div class="ico">🏫</div><div><strong>Моя школа</strong><span>Навчання та розклад</span></div></div>
+ </section>
+ <section class="section">
+  <div class="section-head"><div><h2>Знайди свій розділ</h2><p>Усе необхідне для навчання та викладання</p></div></div>
+  <div class="categories">
+   <a class="category" href="#popular" onclick="showSection('Матеріали')"><span class="emoji">📖</span><b>Матеріали</b></a>
+   <a class="category" href="#popular" onclick="showSection('Тести')"><span class="emoji">📝</span><b>Тести</b></a>
+   <a class="category" href="#popular" onclick="showSection('Курси')"><span class="emoji">🎓</span><b>Курси</b></a>
+   <a class="category" href="#popular" onclick="showSection('Олімпіади')"><span class="emoji">🏆</span><b>Олімпіади</b></a>
+   <a class="category" href="#popular" onclick="showSection('Вебінари')"><span class="emoji">🎥</span><b>Вебінари</b></a>
+   <a class="category" href="#popular" onclick="showSection('Бібліотека')"><span class="emoji">📚</span><b>Бібліотека</b></a>
+  </div>
+ </section>
+ <section class="section" id="popular">
+  <div class="section-head"><div><h2 id="contentTitle">Популярні матеріали</h2><p id="contentSubtitle">Корисні ресурси для уроків і самостійного навчання</p></div><a class="link" href="#popular" onclick="showSection('Матеріали')">Усі матеріали →</a></div>
+  <div class="cards" id="cards">
+   <article class="card" data-search="інформатика 6 клас уроки завдання матеріали"><div class="card-cover">💻</div><div class="card-body"><span class="tag">ІНФОРМАТИКА · 6 КЛАС</span><h3>Інформатика: навчальні матеріали</h3><p>Завдання, практичні роботи та матеріали до уроків.</p><div class="card-foot"><span>📄 Матеріал</span><b class="link">Переглянути →</b></div></div></article>
+   <article class="card" data-search="українська мова тест онлайн перевірка знань"><div class="card-cover green">✍️</div><div class="card-body"><span class="tag">УКРАЇНСЬКА МОВА</span><h3>Перевір свої знання</h3><p>Онлайн-тест для повторення навчального матеріалу.</p><div class="card-foot"><span>📝 Тест</span><b class="link">Почати →</b></div></div></article>
+   <article class="card" data-search="вчитель методична розробка презентація конспект"><div class="card-cover purple">🧑‍🏫</div><div class="card-body"><span class="tag">ДЛЯ ВЧИТЕЛІВ</span><h3>Методична скарбничка</h3><p>Конспекти, презентації та ідеї для проведення уроків.</p><div class="card-foot"><span>📚 Бібліотека</span><b class="link">Переглянути →</b></div></div></article>
+  </div>
+ </section>
+ <section class="section feature-grid">
+  <div class="feature blue"><div class="big">🧑‍🎓</div><span class="tag">УЧНЯМ</span><h3>Твій навчальний кабінет</h3><p>Розклад, домашні завдання, оцінки, тести та навчальні матеріали — у зручному місці.</p><button class="btn-primary" onclick="openModal('login')">Увійти до кабінету</button></div>
+  <div class="feature"><div class="big">🧑‍🏫</div><span class="tag">УЧИТЕЛЯМ</span><h3>Створюй і ділися</h3><p>Публікуй матеріали, створюй тести, плануй уроки та веди електронний журнал.</p><button class="btn-light" onclick="openModal('register')">Стати автором</button></div>
+ </section>
+ <section class="section">
+  <div class="section-head"><div><h2>Інструменти «Моя школа»</h2><p>Для організації щоденного навчання</p></div></div>
+  <div class="school-tools">
+   <button class="tool" onclick="openModal('login')"><span>📊</span><b>Електронний журнал</b><small>Оцінки та успішність</small></button>
+   <button class="tool" onclick="openModal('login')"><span>🗓️</span><b>Розклад уроків</b><small>Твій навчальний тиждень</small></button>
+   <button class="tool" onclick="openModal('login')"><span>📌</span><b>Домашні завдання</b><small>Завдання від учителів</small></button>
+   <button class="tool" onclick="openModal('login')"><span>📑</span><b>КТП учителя</b><small>Календарне планування</small></button>
+  </div>
+ </section>
+ <section class="section banner"><div><h2>Твоя школа — твій цифровий простір</h2><p>Навчайся, розвивайся та відкривай нові можливості разом з E-School.</p></div><button onclick="openModal('register')">Приєднатися</button></section>
+</main>
+<footer class="footer"><div class="wrap footer-grid"><div><a class="brand" href="#" style="color:white"><span class="logo">E</span><span>E-School</span></a><p>Освітній портал для учнів, учителів і батьків.</p><p>© E-School</p></div><div><h3>Портал</h3><div class="footer-links"><a href="#popular" onclick="showSection('Матеріали')">Матеріали</a><a href="#popular" onclick="showSection('Тести')">Тести</a><a href="#popular" onclick="showSection('Курси')">Курси</a></div></div><div><h3>Школа</h3><div class="footer-links"><a href="#popular" onclick="openModal('login')">Електронний журнал</a><a href="#popular" onclick="openModal('login')">Розклад</a><a href="#popular" onclick="openModal('login')">Кабінет учня</a></div></div></div></footer>
+<div class="modal-back" id="modalBack" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="close" onclick="closeModal()">✕</button><h2 id="modalTitle">Вхід до E-School</h2><p style="color:#65758b">Форма входу в цьому опублікованому макеті демонстраційна. Реальні облікові записи потрібно підключити до сервера.</p><label>Електронна пошта</label><input type="email" placeholder="name@example.com"><label>Пароль</label><input type="password" placeholder="Пароль"><button class="btn-primary" style="width:100%" onclick="toast('Для справжнього входу потрібен сервер і база користувачів.');closeModal()">Продовжити</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const sections={ "Головна":["Популярні матеріали","Корисні ресурси для уроків і самостійного навчання"],"Матеріали":["Навчальні матеріали","Матеріали для уроків і самостійного навчання"],"Тести":["Онлайн-тести","Перевір свої знання"],"Курси":["Навчальні курси","Навчайся у власному темпі"],"Олімпіади":["Олімпіади та конкурси","Завдання й підготовка до інтелектуальних змагань"],"Вебінари":["Вебінари","Навчальні зустрічі та записи"],"Бібліотека":["Електронна бібліотека","Корисні ресурси для навчання"],"Моя школа":["Моя школа","Особисті навчальні інструменти"]};
+function showSection(name){document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.section===name));document.getElementById('contentTitle').textContent=sections[name]?.[0]||name;document.getElementById('contentSubtitle').textContent=sections[name]?.[1]||'';document.getElementById('popular').scrollIntoView({behavior:'smooth'});if(name==='Моя школа')toast('Для шкільного кабінету потрібен вхід.');}
+document.querySelectorAll('#nav button').forEach(b=>b.addEventListener('click',()=>showSection(b.dataset.section)));
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('searchInput').value.toLowerCase();let count=0;document.querySelectorAll('#cards .card').forEach(c=>{const match=c.dataset.search.includes(q)||!q;c.style.display=match?'':'none';if(match)count++});document.getElementById('contentTitle').textContent=q?'Результати пошуку':'Популярні матеріали';document.getElementById('contentSubtitle').textContent=q?`Знайдено матеріалів: ${count}`:'Корисні ресурси для навчання';document.getElementById('popular').scrollIntoView({behavior:'smooth'});});
+function openModal(mode){document.getElementById('modalTitle').textContent=mode==='register'?'Реєстрація в E-School':'Вхід до E-School';document.getElementById('modalBack').classList.add('show')}
+function closeModal(){document.getElementById('modalBack').classList.remove('show')}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3500)}
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>toast('Сторінку матеріалу буде підключено до бази порталу.')));
+</script>
+</body></html>

@@ -1,0 +1,14 @@
+{
+  "name": "e-school-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E-School educational portal with SQLite database",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=22.13.0"},
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}
